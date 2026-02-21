@@ -1,0 +1,8 @@
+## Interface: 20505
+## Title: QuestRewardAlert
+## Notes: Alerts you when you encounter a quest with important reward choices. Edit the quest list at the top of QuestRewardAlert.lua.
+## Author: KindredTwitch
+## Version: 1.0.0
+## X-Keywords: quest, reward, alert, tbc
+
+QuestRewardAlert.lua
